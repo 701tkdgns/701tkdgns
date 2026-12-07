@@ -64,7 +64,7 @@ Here are some ideas to get you started:
     </td>
    </tr>
    <tr>
-    <th>Databases / Cashe</th>
+    <th>Databases / Cache</th>
     <td>
      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" />
      <img src="https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white" />
