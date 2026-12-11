@@ -42,7 +42,6 @@ Here are some ideas to get you started:
      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=JavaScript&logoColor=black"/>
      <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=PYTHON&logoColor=white"/>
      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white"/>
-     <!-- <img src="https://img.shields.io/badge/Spring-6DB33F?style=flat&logo=spring&logoColor=white"/> -->
     </td>
    </tr>
    <tr>
@@ -74,19 +73,4 @@ Here are some ideas to get you started:
   </tbody>
  </table>
  </div>
- 
 </div>
-
-
-
- <!-- <h2>개인 사이트 <a href="https://701tkdgns.github.io/portfolio2">링크</a> </h2> -->
-  <!--
-  <h2> Tech Stack </h2> 
-  <div class="d-flex"> 
-    <img src="https://img.shields.io/badge/DotNet-512BD4?style=for-the-badge&logo=dotnet&logoColor=black"/>
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=black"/>
-    <img src="https://img.shields.io/badge/PYTHON-3776ab?style=for-the-badge&logo=PYTHON&logoColor=white"/>
-    <img src="https://img.shields.io/badge/REACT-61DAFB?style=for-the-badge&logo=REACT&logoColor=black"/>
-    <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white"/>
-  </div>
-  -->
