@@ -17,7 +17,8 @@ Here are some ideas to get you started:
 <div>
   <h4> Hello, I'm Park Sang Hoon. </h4>
  <hr/>
-  <p> I'm a developer who strives to create value for the world through knowledge sharing. <p/>
+  <p> I'm a backend developer with experience in building and operating game servers and real-time services using C#. </p>
+  <p> I strive to create value for the world through knowledge sharing.</p>
   <p> <h4> Keep Learning, Keep Coding, Keep Doing. </h4> </p>
 </div>
 <hr/>
