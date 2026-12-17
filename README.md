@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 <!-- [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=701tkdgns&layout=compact)](https://github.com/anuraghazra/github-readme-stats) -->
 
 <div>
-  <h4> Hello, I'm Park Sang Hoon. </h4>
+  <h4> Hello, I'm Park SangHoon. </h4>
  <hr/>
   <p> I'm a backend developer with experience in building and operating game servers and real-time services using C#. </p>
   <p> I strive to create value for the world through knowledge sharing.</p>
@@ -49,7 +49,7 @@ Here are some ideas to get you started:
     <th>Backend</th>
     <td>
      <img src="https://img.shields.io/badge/ASP.NET Core-512BD4?style=flat&logo=dotnet&logoColor=white"/>
-     <img src="https://img.shields.io/badge/Node.Js-339933?style=flat&logo=Node.js&logoColor=white"/>
+     <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=Node.js&logoColor=white"/>
      <img src="https://img.shields.io/badge/Express-0A0A0A?style=flat&logo=Express&logoColor=white"/>
     </td>
    </tr>
@@ -57,7 +57,7 @@ Here are some ideas to get you started:
     <th>DevOps / Tools</th>
     <td>
      <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white"/>
-     <img src="https://img.shields.io/badge/Svn-F7DF1E?logo=svn&logoColor=white"/>
+     <img src="https://img.shields.io/badge/SVN-F7DF1E?logo=git&logoColor=black"/>
      <img src="https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white"/>
      <img src="https://img.shields.io/badge/Docker-6172FF?logo=docker&logoColor=white"/>
      <img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white"/>
@@ -74,4 +74,23 @@ Here are some ideas to get you started:
   </tbody>
  </table>
  </div>
+  <div>
+    <h3> Personal Projects </h3>
+    <ul>
+      <li>
+        <strong>Chat Server</strong>
+        - An asynchronous TCP chat server built with C# and SocketAsyncEventArgs.
+      </li>
+    </ul>
+  </div>
+  <!-- <div>
+    <h3> Open Source Contributions </h3>
+    <ul>
+      <li>
+        <strong>
+          <a href="https://github.com/Unity-Technologies/UnityDataTools">UnityDataTools</a>
+        </strong>
+      </li>
+    </ul>
+  </div> -->
 </div>
